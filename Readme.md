@@ -8,7 +8,7 @@ Built with a modern dark-editorial aesthetic inspired by Vercel, Linear, Raycast
 
 ## Live Site
 
-Deploy via GitHub Pages: [BLOG](https://haridass-7.github.io/4-Days-vac-blog/)
+Visit blog: [BLOG](https://haridass-7.github.io/4-Days-vac-blog/)
 
 ---
 
