@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 03 — AI Assistants &amp; MCP Integration | The Agentic AI Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">AI</span><span>AI Journal</span><span class="status-dot"></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="day-1.html">Day 01</a>
+        <a href="day-2.html">Day 02</a>
+        <a href="day-3.html" class="active">Day 03</a>
+        <a href="day-4.html">Day 04</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container article-layout">
+    <article class="article-content">
+      <header class="article-header">
+        <div class="article-meta">
+          <span class="badge">DAY 03</span>
+          <span>5 min read</span>
+          <span>VCET, Erode</span>
+        </div>
+        <h1>Building Practical AI Assistants and MCP Integration</h1>
+        <p>Designing academic AI assistants with embeddings, vector search, and connecting agents to GitHub via the Model Context Protocol.</p>
+      </header>
+
+      <section class="article-section" id="topics">
+        <h2>Topics Covered</h2>
+        <ul>
+          <li>Practical implementation of AI assistants.</li>
+          <li>AI Course Assistant, Student Research Assistant, and College Handbook Assistant.</li>
+          <li>Embeddings and vector databases.</li>
+          <li>Semantic search and information retrieval.</li>
+          <li>GitHub MCP integration with Personal Access Token (PAT) and Bearer Authentication.</li>
+          <li>Tool integration and agent memory.</li>
+        </ul>
+      </section>
+
+      <section class="article-section" id="implementations">
+        <h2>Practical Implementations</h2>
+        <p>During the third day, we focused on building practical AI-powered assistants using n8n:</p>
+        <h3>1. AI Course Assistant</h3>
+        <p>Developed an AI assistant concept designed to help students understand course-related information and answer academic queries.</p>
+        <h3>2. Student Research Assistant</h3>
+        <p>Explored an AI research assistant workflow that helps organize research information and support students in their research activities.</p>
+        <h3>3. College Handbook Assistant</h3>
+        <p>Worked on an AI assistant concept that retrieves relevant information from college handbook content and responds to student queries.</p>
+      </section>
+
+      <section class="article-section" id="mcp">
+        <h2>GitHub MCP Integration</h2>
+        <p>We explored Model Context Protocol (MCP), which provides a standardized way for AI applications to connect with external tools and data sources. Using an n8n MCP Client node connected to GitHub, the AI agent can interact directly with repositories.</p>
+        <div class="code-block">
+          <div class="code-header"><span>MCP Client Configuration</span><button class="copy-btn">Copy</button></div>
+          <pre><code>Endpoint:  https://api.githubcopilot.com/mcp/
+Transport: HTTP Streamable
+Auth:      Bearer Auth (GitHub Personal Access Token)</code></pre>
+        </div>
+      </section>
+
+      <section class="article-section" id="takeaways">
+        <h2>Key Takeaways</h2>
+        <div class="callout">
+          <ul>
+            <li>Explored practical AI assistant development.</li>
+            <li>Understood embeddings and vector database concepts.</li>
+            <li>Learned semantic retrieval and RAG workflows.</li>
+            <li>Explored MCP-based tool integration and GitHub authentication.</li>
+            <li>Learned how tools and memory extend AI agent capabilities.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="article-nav">
+        <a href="day-2.html" class="article-nav-card">
+          <div class="article-nav-label">&larr; Previous Day</div>
+          <div class="article-nav-title">Day 02: n8n Workflows</div>
+        </a>
+        <a href="day-4.html" class="article-nav-card" style="text-align:right;">
+          <div class="article-nav-label">Next Day &rarr;</div>
+          <div class="article-nav-title">Day 04: Multi-Agent Systems</div>
+        </a>
+      </nav>
+    </article>
+
+    <aside class="toc">
+      <div class="toc-title">On This Page</div>
+      <a href="#topics">Topics Covered</a>
+      <a href="#implementations">Implementations</a>
+      <a href="#mcp">GitHub MCP</a>
+      <a href="#takeaways">Key Takeaways</a>
+    </aside>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><p>&copy; 2026 Haridass P</p><a href="#top">Back to Top &uarr;</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

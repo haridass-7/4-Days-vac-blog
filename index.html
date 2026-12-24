@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Agentic AI Journal — Exploring the World of Agentic AI</title>
+  <meta name="description" content="A four-day journey into intelligent agents, MCP architecture, workflow automation, and AI evaluation by Haridass P." />
+  <meta property="og:title" content="The Agentic AI Journal" />
+  <meta property="og:description" content="A Four-Day Journey into Intelligent Agents, MCP Architecture, AI Development, and Evaluation." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">AI</span>
+        <span>AI Journal</span>
+        <span class="status-dot" title="Active Publication"></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#top" class="active">Home</a>
+        <a href="#journey">Learning Journey</a>
+        <a href="#insights">Technical Insights</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/haridass-7" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/haridass-p" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.66 8.75 21 11.4 21 14.84V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg>
+        </a>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="badge">AGENTIC AI VAC | 2026</span>
+          <h1>Exploring the World of Agentic AI</h1>
+          <p class="hero-desc">
+            From understanding intelligent agents to building and evaluating AI-powered applications — documenting my four-day journey into the future of AI.
+          </p>
+          <div class="hero-cta">
+            <a href="#journey" class="btn btn-primary">Explore My Journey</a>
+            <a href="https://github.com/haridass-7" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub Projects</a>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-header">
+            <span>ARCHITECTURE // PIPELINE</span>
+            <span>MCP + AGENTS</span>
+          </div>
+          <div class="arch-pipeline">
+            <div class="arch-node">
+              <span class="arch-node-title">LLM</span>
+              <span class="arch-node-sub">Reasoning &amp; Generation</span>
+            </div>
+            <div class="arch-connector"></div>
+            <div class="arch-node">
+              <span class="arch-node-title">AI Agent</span>
+              <span class="arch-node-sub">Orchestration &amp; Memory</span>
+            </div>
+            <div class="arch-connector"></div>
+            <div class="arch-node">
+              <span class="arch-node-title">MCP Client</span>
+              <span class="arch-node-sub">Streamable HTTP / Auth</span>
+            </div>
+            <div class="arch-connector"></div>
+            <div class="arch-node">
+              <span class="arch-node-title">MCP Server</span>
+              <span class="arch-node-sub">Standardized Protocol</span>
+            </div>
+            <div class="arch-connector"></div>
+            <div class="arch-node">
+              <span class="arch-node-title">Tools</span>
+              <span class="arch-node-sub">GitHub, Calendar, Drive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Learning Journey</span>
+          <h2>Four Days. One Journey. Endless Possibilities.</h2>
+          <p>Structured documentation of the four-day Value Added Course on Agentic AI Engineering at Velalar College of Engineering and Technology (VCET), Erode.</p>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <div>
+              <div class="day-label">DAY 01</div>
+              <h3>Foundations of Generative AI &amp; Agentic AI</h3>
+              <p>Explored LLMs, transformer architectures, tokenization, multimodal AI, RAG, and workflow automation platforms.</p>
+              <div class="tag-row">
+                <span class="tag">LLMs</span>
+                <span class="tag">Transformers</span>
+                <span class="tag">RAG</span>
+                <span class="tag">n8n</span>
+                <span class="tag">Zapier</span>
+              </div>
+              <ul class="outcome-list">
+                <li>Difference between traditional AI and agentic systems.</li>
+                <li>Fundamentals of RAG and workflow automation.</li>
+              </ul>
+            </div>
+            <a href="day-1.html" class="btn btn-secondary btn-sm">Read Article &rarr;</a>
+          </article>
+
+          <article class="journey-card reveal">
+            <div>
+              <div class="day-label">DAY 02</div>
+              <h3>Workflow Automation &amp; AI Agents Using n8n</h3>
+              <p>Hands-on with n8n nodes, triggers, webhooks, REST APIs, RAG-based AI agents, and conversational memory.</p>
+              <div class="tag-row">
+                <span class="tag">n8n</span>
+                <span class="tag">Webhooks</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Memory</span>
+              </div>
+              <ul class="outcome-list">
+                <li>Connected LLMs with event-driven automated workflows.</li>
+                <li>Session management and conversational context.</li>
+              </ul>
+            </div>
+            <a href="day-2.html" class="btn btn-secondary btn-sm">Read Article &rarr;</a>
+          </article>
+
+          <article class="journey-card reveal">
+            <div>
+              <div class="day-label">DAY 03</div>
+              <h3>Practical AI Assistants &amp; MCP Integration</h3>
+              <p>Built course, research, and handbook assistant workflows using embeddings, vector search, and GitHub MCP integration.</p>
+              <div class="tag-row">
+                <span class="tag">MCP</span>
+                <span class="tag">GitHub PAT</span>
+                <span class="tag">Vector DB</span>
+                <span class="tag">RAG</span>
+              </div>
+              <ul class="outcome-list">
+                <li>Semantic retrieval using embeddings and vector databases.</li>
+                <li>Authenticated external tool connectivity via MCP.</li>
+              </ul>
+            </div>
+            <a href="day-3.html" class="btn btn-secondary btn-sm">Read Article &rarr;</a>
+          </article>
+
+          <article class="journey-card reveal">
+            <div>
+              <div class="day-label">DAY 04</div>
+              <h3>Local AI, Prompt Evaluation &amp; Multi-Agent Systems</h3>
+              <p>Explored OpenClaw, Ollama (Qwen3 4B), Promptfoo evaluation, and built the CampusMind 5-agent exam planner in n8n.</p>
+              <div class="tag-row">
+                <span class="tag">Ollama</span>
+                <span class="tag">Promptfoo</span>
+                <span class="tag">OpenClaw</span>
+                <span class="tag">CampusMind</span>
+              </div>
+              <ul class="outcome-list">
+                <li>Local LLM execution and structured prompt evaluation.</li>
+                <li>Sequential 5-agent collaboration with MCP tools.</li>
+              </ul>
+            </div>
+            <a href="day-4.html" class="btn btn-secondary btn-sm">Read Article &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technical Insights</span>
+          <h2>Core Concepts &amp; Architecture</h2>
+          <p>An editorial breakdown of the concepts explored across the four-day course.</p>
+        </div>
+
+        <div class="insights-grid reveal">
+          <div class="insight-card">
+            <h3>What is Agentic AI?</h3>
+            <p>Unlike conventional models that only generate text, AI agents use tools, maintain memory, and execute multi-step tasks toward a goal.</p>
+          </div>
+          <div class="insight-card">
+            <h3>Model Context Protocol (MCP)</h3>
+            <p>A standardized protocol connecting AI applications to external tools and data sources such as GitHub, Google Calendar, and Google Drive.</p>
+          </div>
+          <div class="insight-card">
+            <h3>Evaluation with Promptfoo</h3>
+            <p>Prompt testing and test-case execution to systematically assess and compare LLM responses before relying on them in workflows.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Traditional AI</th>
+                <th>Agentic AI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Primary Role</strong></td>
+                <td>Generates single-turn responses</td>
+                <td>Executes structured, multi-step tasks</td>
+              </tr>
+              <tr>
+                <td><strong>External Access</strong></td>
+                <td>Limited to internal training knowledge</td>
+                <td>Connects to APIs, RAG, and MCP tools</td>
+              </tr>
+              <tr>
+                <td><strong>State &amp; Memory</strong></td>
+                <td>Stateless per prompt</td>
+                <td>Maintains session &amp; conversational memory</td>
+              </tr>
+              <tr>
+                <td><strong>Orchestration</strong></td>
+                <td>Single model invocation</td>
+                <td>Sequential multi-agent collaboration (e.g., CampusMind)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Projects</span>
+          <h2>Things I've Built &amp; Explored</h2>
+          <p>Practical implementations and documentation built during the Agentic AI Engineering VAC.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div>
+              <h3>AI-Agent-MCP-Client</h3>
+              <p>Connects GitHub via an MCP Client node (HTTP Streamable transport with Bearer Auth) to an AI Agent using an OpenAI Chat Model and Simple Memory.</p>
+              <div class="tag-row">
+                <span class="tag">MCP</span>
+                <span class="tag">n8n</span>
+                <span class="tag">GitHub API</span>
+                <span class="tag">Bearer Auth</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/haridass-7/AI-Agent-MCP-Client-" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub Repo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div>
+              <h3>Agentic AI VAC Blog</h3>
+              <p>A dark-editorial developer journal documenting all four days of the Agentic AI Engineering Value Added Course, including CampusMind architecture.</p>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">GitHub Pages</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/haridass-7/agentic-ai-vac-blog" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub Repo</a>
+              <a href="#journey" class="btn btn-secondary btn-sm">Read Journal</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Stack</span>
+          <h2>Technologies &amp; Tools</h2>
+          <p>Core technologies covered and explored across the four-day course.</p>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-item">Agentic AI</div>
+          <div class="stack-item">LLMs</div>
+          <div class="stack-item">MCP</div>
+          <div class="stack-item">n8n</div>
+          <div class="stack-item">RAG</div>
+          <div class="stack-item">Promptfoo</div>
+          <div class="stack-item">Ollama</div>
+          <div class="stack-item">OpenClaw</div>
+          <div class="stack-item">Git</div>
+          <div class="stack-item">GitHub</div>
+          <div class="stack-item">JavaScript</div>
+          <div class="stack-item">Python</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="takeaways">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Summary</span>
+          <h2>What I Learned</h2>
+          <p>Core technical and practical lessons from bridging theory to multi-agent implementation.</p>
+        </div>
+
+        <div class="takeaways-grid reveal">
+          <div class="takeaway-card"><span class="takeaway-num">01</span><p>AI systems move beyond generating answers when paired with tools, memory, and orchestration.</p></div>
+          <div class="takeaway-card"><span class="takeaway-num">02</span><p>n8n triggers, webhooks, and REST APIs turn LLMs into event-driven automation pipelines.</p></div>
+          <div class="takeaway-card"><span class="takeaway-num">03</span><p>Embeddings and vector search ground responses in external knowledge via RAG.</p></div>
+          <div class="takeaway-card"><span class="takeaway-num">04</span><p>MCP standardizes how AI agents authenticate and interact with platforms like GitHub and Google Workspace.</p></div>
+          <div class="takeaway-card"><span class="takeaway-num">05</span><p>Ollama enables local LLM execution while Promptfoo brings structured testing to prompts.</p></div>
+          <div class="takeaway-card"><span class="takeaway-num">06</span><p>Sequential multi-agent workflows like CampusMind decompose complex tasks across specialized agents.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" style="border-bottom: none;">
+      <div class="container">
+        <div class="about-card reveal">
+          <div class="about-info">
+            <span class="section-kicker">Author</span>
+            <h3>Haridass P</h3>
+            <p class="about-meta">AI &amp; Data Science Engineering Student &bull; Velalar College of Engineering and Technology (VCET), Erode</p>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/haridass-7" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub</a>
+            <a href="https://www.linkedin.com/in/haridass-p" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Haridass P &bull; The Agentic AI Journal</p>
+      <div class="footer-links">
+        <a href="https://github.com/haridass-7" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/haridass-p" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

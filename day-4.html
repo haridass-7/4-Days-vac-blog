@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 04 — Local AI, Promptfoo &amp; CampusMind | The Agentic AI Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">AI</span><span>AI Journal</span><span class="status-dot"></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="day-1.html">Day 01</a>
+        <a href="day-2.html">Day 02</a>
+        <a href="day-3.html">Day 03</a>
+        <a href="day-4.html" class="active">Day 04</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container article-layout">
+    <article class="article-content">
+      <header class="article-header">
+        <div class="article-meta">
+          <span class="badge">DAY 04</span>
+          <span>6 min read</span>
+          <span>VCET, Erode</span>
+        </div>
+        <h1>Local AI, Prompt Evaluation and Multi-Agent Systems</h1>
+        <p>Running local LLMs with Ollama, evaluating prompts with Promptfoo, and building CampusMind — a sequential 5-agent examination planning system in n8n.</p>
+      </header>
+
+      <section class="article-section" id="tools">
+        <h2>Tools Explored</h2>
+        <ul>
+          <li><strong>OpenClaw:</strong> Explored an AI agent platform for working with AI models and tools.</li>
+          <li><strong>Ollama:</strong> Installed and explored local Large Language Model execution, including Qwen3 4B.</li>
+          <li><strong>Promptfoo:</strong> Explored prompt testing, evaluation, and test-case execution to assess AI model responses.</li>
+          <li><strong>n8n:</strong> Used to develop an interconnected multi-agent automation workflow.</li>
+        </ul>
+      </section>
+
+      <section class="article-section" id="campusmind">
+        <h2>Major Practical Project — CampusMind</h2>
+        <p>CampusMind is an AI-powered examination planning system developed using n8n. Five specialized AI agents are connected sequentially so each agent processes the output of the previous agent and performs a specific task.</p>
+
+        <figure class="article-figure">
+          <img src="images/campusmind-architecture.png" alt="CampusMind 5-Agent Exam Planner Architecture" />
+          <figcaption>CampusMind: 5-Agent Exam Planner workflow in n8n (place your screenshot at <code>images/campusmind-architecture.png</code>).</figcaption>
+        </figure>
+
+        <div class="code-block">
+          <div class="code-header"><span>Sequential Pipeline</span><button class="copy-btn">Copy</button></div>
+          <pre><code>User Input -> Academic Data Agent -> Scheduling Agent -> Resource Agent -> Prediction Agent -> Coordinator Agent -> Final Output</code></pre>
+        </div>
+
+        <div style="margin: 20px 0 24px;">
+          <a href="https://github.com/haridass-7/CampusMind-5-Agent-Exam-Planner" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+            View CampusMind Repository &rarr;
+          </a>
+        </div>
+
+        <ol>
+          <li><strong>Academic Data Agent (Haridass P):</strong> Extracts subjects, student counts, rooms, teachers, exam dates, and holidays into a clear table. (Gemini Model 1, Memory 1, Calculator 1)</li>
+          <li><strong>Scheduling Agent (Kamalesh):</strong> Creates the exam timetable while avoiding same-day exams, holidays, and Sundays. (DeepSeek Chat Model, Memory 2, Day Finder, Google Calendar MCP)</li>
+          <li><strong>Resource Agent (Sanjit):</strong> Assigns rooms with enough seats and invigilators to each exam without double-booking. (Anthropic Chat Model, Memory 3, Calculator 3)</li>
+          <li><strong>Prediction Agent (Lalith):</strong> Checks for clashes and errors, fixes them, and marks each exam's risk as LOW, MEDIUM, or HIGH with a reason. (OpenAI Chat Model, Memory 4, Clash Checker)</li>
+          <li><strong>Coordinator Agent (Lalith):</strong> Writes the final report (timetable, rooms, invigilators, risks, issues needing a human) and a short student notice. (Anthropic Chat Model, Memory 5, Google Drive MCP, Calculator 5)</li>
+        </ol>
+      </section>
+
+      <section class="article-section" id="takeaways">
+        <h2>Key Takeaways</h2>
+        <div class="callout">
+          <ul>
+            <li>Explored local LLM execution using Ollama (Qwen3 4B).</li>
+            <li>Understood AI agent platforms through OpenClaw.</li>
+            <li>Learned prompt evaluation using Promptfoo.</li>
+            <li>Developed a sequential five-agent workflow using n8n and MCP tools.</li>
+            <li>Understood how specialized AI agents collaborate to solve real-world problems.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="article-nav">
+        <a href="day-3.html" class="article-nav-card">
+          <div class="article-nav-label">&larr; Previous Day</div>
+          <div class="article-nav-title">Day 03: Assistants &amp; MCP</div>
+        </a>
+        <a href="index.html" class="article-nav-card" style="text-align:right;">
+          <div class="article-nav-label">Finish &rarr;</div>
+          <div class="article-nav-title">Back to Journal Home</div>
+        </a>
+      </nav>
+    </article>
+
+    <aside class="toc">
+      <div class="toc-title">On This Page</div>
+      <a href="#tools">Tools Explored</a>
+      <a href="#campusmind">CampusMind Project</a>
+      <a href="#takeaways">Key Takeaways</a>
+    </aside>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><p>&copy; 2026 Haridass P</p><a href="#top">Back to Top &uarr;</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
