@@ -8,7 +8,7 @@ Built with a modern dark-editorial aesthetic inspired by Vercel, Linear, Raycast
 
 ## Live Site
 
-Deploy via GitHub Pages: `https://haridass-7.github.io/agentic-ai-vac-blog/`
+Deploy via GitHub Pages: BLOG[haridass-7](https://github.com/haridass-7)
 
 ---
 
